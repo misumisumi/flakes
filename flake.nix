@@ -124,10 +124,12 @@
             update-pkgs = import ./scripts/update-pkgs.nix {
               inherit lib packages;
               inherit (pkgs) nix-update writeShellScriptBin;
+              nixpkgsPath = pkgs.path;
             };
             update-pkgs-hashes = import ./scripts/update-pkgs.nix {
               inherit lib packages;
               inherit (pkgs) nix-update writeShellScriptBin;
+              nixpkgsPath = pkgs.path;
               hashOnly = true;
             };
           };
