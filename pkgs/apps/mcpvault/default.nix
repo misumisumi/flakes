@@ -6,20 +6,20 @@
 }:
 let
   pname = "mcpvault";
-  version = "0.18.4";
+  version = "0.18.5";
 in
 buildNpmPackage {
   inherit pname version;
   src = fetchurl {
     url = "https://registry.npmjs.org/@bitbonsai/mcpvault/-/mcpvault-${version}.tgz";
-    sha256 = "sha256-nqWXILhUd9byZL6llr1bWXL2OE/ydRXx36NmHcVWIX0=";
+    sha256 = "sha256-apKF9L/effJ7vzvVfHMmO3UYh8rrnjOEZDJ9VVhPjvg=";
   };
 
   dontNpmBuild = true;
   postPatch = ''
     cp ${./package-lock.json} ./package-lock.json
   '';
-  npmDepsHash = "sha256-qtrYIYxodUqDoLb+VsQW5kyCm5i3a+S8bMdsJqvkwrY=";
+  npmDepsHash = "sha256-dgBwfhde78DrvpYTsl4Prh8FqSSgaZUbdEj9mF7xAdw=";
 
   passthru.updateScript = nix-update-script {
     extraArgs = [
