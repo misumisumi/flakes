@@ -2,6 +2,7 @@
   lib,
   packages,
   nix-update,
+  nixpkgsPath,
   writeShellScriptBin,
   hashOnly ? false,
 }:
@@ -44,6 +45,12 @@ let
 
   app = writeShellScriptBin scriptName ''
     set -euo pipefail
+
+    # nix-update and nested update scripts (e.g. nix-shell -p nix-update)
+    # resolve <nixpkgs> through NIX_PATH. Point it at the same nixpkgs as
+    # this flake so they use the pinned nix-update version instead of
+    # whatever the CI channel happens to provide.
+    export NIX_PATH="nixpkgs=${nixpkgsPath}''${NIX_PATH:+:''${NIX_PATH}}"
 
     ${concatStringsSep "\n" (
       mapAttrsToList (

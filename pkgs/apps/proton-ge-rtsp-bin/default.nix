@@ -20,6 +20,9 @@ proton-ge-bin.overrideAttrs (
       updateScript = nix-update-script {
         extraArgs = [
           "--flake"
+          # The releases.atom feed contains a tag without a tarball asset;
+          # the GitHub Releases API does not, so use that for version lookup.
+          "--use-github-releases"
           "--version-regex"
           "proton-rtsp-(.*)"
           "--override-filename"

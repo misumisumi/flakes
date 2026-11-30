@@ -1,0 +1,10 @@
+{
+  "blender-bin": {
+    "version": "5.3.0",
+    "hash": "sha256-2suCZBl6P3/aYAEoWlpQb8l+6UOIEmHCw71jyILyLgU="
+  },
+  "blender-bin_lts": {
+    "version": "5.2.5",
+    "hash": "sha256-apPxMW6nlN7DAnEp+8BfSLNoGEviWo+ZPdAwGmAgogQ="
+  }
+}
