@@ -37,14 +37,14 @@
     };
   zotero-reading-list =
     let
-      version = "1.7.2";
+      version = "1.7.3";
     in
     {
       pname = "zotero-reading-list";
       inherit version;
       src = fetchurl {
         url = "https://github.com/Dominic-DallOsto/zotero-reading-list/releases/download/v${version}/zotero-reading-list.xpi";
-        sha256 = "sha256-wDgowOm2Ru/gWeIfKGaBBzn/KUIw+zYSpYFJXhUuNo8=";
+        sha256 = "sha256-EHlk0FKEV/pTgIXe8eH037U36Sv+fmkVYCPUvQvPBOM=";
       };
       addonId = "reading-list@hotmail.com";
       license = "gpl3";
