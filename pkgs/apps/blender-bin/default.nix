@@ -28,16 +28,17 @@
 }:
 let
   inherit (lib.versions) majorMinor;
+  versions = lib.importJSON ./versions.json;
   blender-bin =
     let
-      version = "5.2.5";
+      version = versions."blender-bin".version;
     in
     {
       pname = "blender-bin";
       inherit version;
       src = fetchurl {
         url = "https://ftp.nluug.nl/pub/graphics/blender/release/Blender${majorMinor version}/blender-${version}-linux-x64.tar.xz";
-        sha256 = "sha256-apPxMW6nlN7DAnEp+8BfSLNoGEviWo+ZPdAwGmAgogQ=";
+        hash = versions."blender-bin".hash;
       };
       passthru.updateScript = {
         command = [
@@ -72,14 +73,14 @@ let
     };
   blender-bin_lts =
     let
-      version = "5.2.5";
+      version = versions."blender-bin_lts".version;
     in
     {
       pname = "blender-bin_lts";
       inherit version;
       src = fetchurl {
         url = "https://ftp.nluug.nl/pub/graphics/blender/release/Blender${majorMinor version}/blender-${version}-linux-x64.tar.xz";
-        sha256 = "sha256-apPxMW6nlN7DAnEp+8BfSLNoGEviWo+ZPdAwGmAgogQ=";
+        hash = versions."blender-bin_lts".hash;
       };
       passthru.updateScript = {
         command = [
