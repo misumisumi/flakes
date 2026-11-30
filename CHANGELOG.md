@@ -1,5 +1,16 @@
 # Changelog
 
+## [7.2.4](https://github.com/misumisumi/flakes/compare/v7.2.3...v7.2.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **blender-bin:** keep versions in JSON to avoid cross-package updates ([9d97caa](https://github.com/misumisumi/flakes/commit/9d97caa3fb1a0174b4574209683cc24f84836c99))
+* make update-repo work with nix-update 1.17.0 ([6375b67](https://github.com/misumisumi/flakes/commit/6375b67159b8c9b177f635c1044555a9a77f4e37))
+* **proton-ge-rtsp-bin:** use GitHub Releases API for version lookup ([ef6f6e5](https://github.com/misumisumi/flakes/commit/ef6f6e514fa82a0bb626032ca59bba941d359504))
+* remove patch for nix-update ver 1.16 ([9367803](https://github.com/misumisumi/flakes/commit/9367803eaeb6b125036056fcd10f9bae8a904371))
+* **update-pkgs:** use flake nixpkgs for &lt;nixpkgs&gt; lookups ([7ed84b3](https://github.com/misumisumi/flakes/commit/7ed84b31fbe1bdeca11bdc4cb38b97dcde7cfb5d))
+
 ## [7.2.3](https://github.com/misumisumi/flakes/compare/v7.2.2...v7.2.3) (2026-11-21)
 
 
