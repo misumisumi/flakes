@@ -54,6 +54,8 @@ jobs:
         timeout-minutes: 60
         env:
           GH_TOKEN: ${{ steps.generate-token.outputs.token }}
+          # nix-update --use-github-releases reads GITHUB_TOKEN
+          GITHUB_TOKEN: ${{ steps.generate-token.outputs.token }}
         run: |
           nix run .#update-pkgs -- --commit
 
