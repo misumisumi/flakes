@@ -49,14 +49,14 @@ let
     };
   blender-bin_4_5 =
     let
-      version = "4.5.16";
+      version = "4.5.17";
     in
     {
       pname = "blender-bin_4_5";
       inherit version;
       src = fetchurl {
         url = "https://ftp.nluug.nl/pub/graphics/blender/release/Blender4.5/blender-${version}-linux-x64.tar.xz";
-        sha256 = "sha256-I0MrBkl3kIvrGrS38y8CTnMxEFyHXBh9zgAq/4SxDBE=";
+        sha256 = "sha256-t9CdGqfDRv7R5WOQ6BXb8VidRzJHNPutniAH/nXKC40=";
       };
       passthru.updateScript = nix-update-script {
         extraArgs = [
