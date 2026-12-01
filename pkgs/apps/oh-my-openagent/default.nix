@@ -8,7 +8,7 @@
 }:
 let
   system = stdenv.hostPlatform.system;
-  version = "5.1.86";
+  version = "5.1.90";
 
   # Upstream publishes one standalone binary per OS/CPU. Keep the
   # asset name and hash next to each other so the update script can
@@ -16,15 +16,15 @@ let
   assets = {
     "x86_64-linux" = {
       name = "omo-linux-x64";
-      hash = "sha256-9MNbJGDHxvhmq+jZlDCdox5clnePrhLg20nMHTqPuhI=";
+      hash = "sha256-MopLC7ylIASmcqxKrIojDJQ9D/aaicNc+OaklH7NpjY=";
     };
     "aarch64-linux" = {
       name = "omo-linux-arm64";
-      hash = "sha256-53pYTR1IIU3dQ8DLAh1yB/1/TvqbxrjCTvAlRbccoxg=";
+      hash = "sha256-LRFFhj/X4eF4R2MwEnFZg/klqQQWwfJB3FZmE8NYp7g=";
     };
     "aarch64-darwin" = {
       name = "omo-darwin-arm64";
-      hash = "sha256-7cKcBwqMpIylqTVIwJxNB0WOmYcuKjdXnQU42MrgB0w=";
+      hash = "sha256-bh5PyHVP18Or6vAN21VLV5/XcXqXy/4DeUq9Zg/1/KE=";
     };
   };
 
