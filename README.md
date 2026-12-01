@@ -54,7 +54,7 @@ In your `flake.nix`
   - aac-QEMU-amd-11.0.3
   - aac-QEMU-intel-11.0.3
   - anti-anti-cheat-patch-0-unstable-2026-08-08
-  - blender-bin-5.2.5
+  - blender-bin-5.3.0
   - blender-bin_4_5-4.5.17
   - blender-bin_lts-5.2.5
   - bt-dualboot-1.0.1
@@ -69,7 +69,7 @@ In your `flake.nix`
   - mstflint-cx3-support-4.25.0-1
   - ndi-6-6.4.0.2
   - nixos-diff
-  - oh-my-openagent-5.1.86
+  - oh-my-openagent-5.1.90
   - openpace-1.1.4
   - paper-search-mcp-0.1.4-unstable-2026-10-02
   - ppp-scripts-2.5.5
