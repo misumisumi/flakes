@@ -12,18 +12,18 @@
 
 buildPythonPackage rec {
   pname = "pdf-inspector";
-  version = "1.27.1";
+  version = "1.27.2";
   pyproject = true;
 
   src = fetchPypi {
     pname = "pdf_inspector";
     inherit version;
-    hash = "sha256-oCnvN5GcNFewWFmgkChmjFVWIn7vjeydA9rsV7zotCQ=";
+    hash = "sha256-49N7tfOr31c0zfWPhxtpUR6Ibdz18OfnQgP+s91u6EQ=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit pname version src;
-    hash = "sha256-XXXCEYUCw8UxJRwQ+I7zHY4ODWcXVMWBdmYEqwS02ds=";
+    hash = "sha256-3me9piqImRwc6QoljkxVN7vC38IXF1wOywIB7YzCdtw=";
   };
 
   build-system = [
