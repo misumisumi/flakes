@@ -26,12 +26,12 @@ let
   });
 
   pyzotero = python3Packages.pyzotero.overridePythonAttrs (old: rec {
-    version = "1.17.0";
+    version = "1.18.0";
     src = fetchFromGitHub {
       owner = "urschrei";
       repo = "pyzotero";
       tag = "v${version}";
-      hash = "sha256-mNQFpta2tnb7vVCZhmDUSVW9pVnk4gYCf0U09C3GTgU=";
+      hash = "sha256-DIgMPXGLbd6N77gDz033eHJgU6da9cS+esC85bLT1Vc=";
     };
     dependencies = builtins.filter (d: (d.pname or "") != "bibtexparser") (old.dependencies or [ ]) ++ [
       python3Packages.bibtexparser_2
@@ -47,12 +47,12 @@ let
 in
 buildPythonApplication rec {
   pname = "zotero-mcp";
-  version = "0.17.4";
+  version = "0.17.5";
   src = fetchFromGitHub {
     owner = "54yyyu";
     repo = "zotero-mcp";
     tag = "v${version}";
-    hash = "sha256-zq865fdytU5+KVmAiciUJA6m9w6mQIYlsWC8vSNy7Z4=";
+    hash = "sha256-+BDv2/gdrbmVIW9vgsImnd6PCMHbSQJH9v+usUSTqj0=";
   };
   pyproject = true;
 
