@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.5](https://github.com/misumisumi/flakes/compare/v7.2.4...v7.2.5) (2026-12-06)
+
+
+### Bug Fixes
+
+* **zotero-mcp:** override httpx2 to 2.18.0 for pyzotero 1.18.0 ([7bcaf60](https://github.com/misumisumi/flakes/commit/7bcaf60bda9de0d51bac9172d5880ab9df7e67ff))
+
 ## [7.2.4](https://github.com/misumisumi/flakes/compare/v7.2.3...v7.2.4) (2026-11-30)
 
 
