@@ -62,14 +62,14 @@ In your `flake.nix`
   - cups-brother-hll5100dn-3.5.1-1
   - devshell
   - discord-mcp-1.0.0-unstable-2026-10-23
-  - ibis-office-bin-0.8.10
+  - ibis-office-bin-0.8.11
   - julius-speech-4.6
   - mcp-hub-4.2.1
-  - mcpvault-0.18.5
+  - mcpvault-0.18.9
   - mstflint-cx3-support-4.25.0-1
   - ndi-6-6.4.0.2
   - nixos-diff
-  - oh-my-openagent-5.1.90
+  - oh-my-openagent-5.1.96
   - openpace-1.1.4
   - paper-search-mcp-0.1.4-unstable-2026-10-02
   - ppp-scripts-2.5.5
@@ -83,13 +83,13 @@ In your `flake.nix`
   - prettier-plugin-xml-3.4.1
   - proton-ge-rtsp-bin-11.0-20260609-4
   - python3.14-jupynium-0.2.8
-  - python3.14-pdf-inspector-1.27.1
+  - python3.14-pdf-inspector-1.27.2
   - python3.14-valkey-glide-2.6.0
   - python3.14-version_pioneer-0.0.16
   - ricoh-sp-c260series-ppd-1.00
   - skk-emoji-jisyo-0.0.9
   - skk-emoticons-jisyo-0.2.1-unstable-2021-04-02
-  - skk-jawiki-jisyo-2026.11.21.202125
+  - skk-jawiki-jisyo-2026.12.02.120711
   - skk-kaomoji-jisyo-3.35.6354
   - snack-2.2.10
   - tkdnd-2.9.5
@@ -99,9 +99,9 @@ In your `flake.nix`
   - vrchat-vpm-cli-0.1.28
   - wavesurfer-1.8.8p5
   - yaskkserv2-0.1.7
-  - yaskkserv2-dict-2026.11.21.202125
+  - yaskkserv2-dict-2026.12.02.120711
   - zotero-better-bibtex-9.0.77
-  - zotero-mcp-0.17.4
+  - zotero-mcp-0.17.5
   - zotero-pdf-translate-2.4.8
   - zotero-reading-list-1.7.3
   - zotero-scipdf-8.1.1

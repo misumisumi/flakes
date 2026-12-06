@@ -4,14 +4,14 @@
   stdenvNoCC,
 }:
 let
-  version = "2026.11.21.202125";
+  version = "2026.12.02.120711";
 in
 stdenvNoCC.mkDerivation {
   pname = "skk-jawiki-jisyo";
   inherit version;
   src = fetchurl {
     url = "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v${version}/SKK-JISYO.jawiki";
-    sha256 = "sha256-THoKjOrxuPOh250tJoERhbOuUbTRiaP6CwCZqyKQxu8=";
+    sha256 = "sha256-uzWBn1QzsFPS4q6yI0knoczBHVW1kqCF+l5PWBxT1E4=";
   };
   dontUnpack = true;
 
