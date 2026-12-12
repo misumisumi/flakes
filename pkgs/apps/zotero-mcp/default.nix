@@ -1,7 +1,12 @@
 {
   lib,
+  cargo,
   fetchFromGitHub,
+  maturin,
   nix-update,
+  oniguruma,
+  pkg-config,
+  rustc,
   writeShellScript,
   python3Packages,
   rustPlatform,
@@ -35,23 +40,52 @@ let
     }
   );
 
-  inherit (pythonPkgs) buildPythonApplication;
+  inherit (pythonPkgs) buildPythonApplication buildPythonPackage;
 
-  # Upstream pins pdf-inspector==0.2.6, so keep using that version here even
-  # though the overlay provides a newer one.
-  pdf-inspector = pythonPkgs.pdf-inspector.overridePythonAttrs (old: rec {
-    version = "0.2.6";
+  # Upstream (pyproject.toml) pins pdf-inspector==1.27.1. Defined here
+  # (instead of the global python-modules overlay, which is removed) and
+  # exposed via passthru below so it can be referenced as-is. Keep this in
+  # sync with upstream's pin when bumping zotero-mcp.
+  pdf-inspector = buildPythonPackage rec {
+    pname = "pdf-inspector";
+    version = "1.27.1";
+    pyproject = true;
+
     src = pythonPkgs.fetchPypi {
       pname = "pdf_inspector";
       inherit version;
-      hash = "sha256-W7OH85v3qTsCtJGItnC5eY+MzH5Y9o7uWIOlEqoFzrI=";
+      hash = "sha256-oCnvN5GcNFewWFmgkChmjFVWIn7vjeydA9rsV7zotCQ=";
     };
+
     cargoDeps = rustPlatform.fetchCargoVendor {
-      inherit (old) pname;
-      inherit version src;
-      hash = "sha256-/PTqpmL2JdnK/Ejo3IAK/DqTSVrA9zTmFnmRPoc4tLc=";
+      inherit pname version src;
+      hash = "sha256-XXXCEYUCw8UxJRwQ+I7zHY4ODWcXVMWBdmYEqwS02ds=";
     };
-  });
+
+    build-system = [ maturin ];
+
+    nativeBuildInputs = [
+      cargo
+      pkg-config
+      rustPlatform.cargoSetupHook
+      rustPlatform.maturinBuildHook
+      rustc
+    ];
+
+    buildInputs = [ oniguruma ];
+
+    env.RUSTONIG_SYSTEM_LIBONIG = true;
+
+    doCheck = false;
+
+    pythonImportsCheck = [ "pdf_inspector" ];
+
+    meta = {
+      description = "Fast PDF inspection, classification, and text extraction";
+      homepage = "https://github.com/firecrawl/pdf-inspector";
+      license = lib.licenses.mit;
+    };
+  };
 
   pyzotero = pythonPkgs.pyzotero.overridePythonAttrs (old: rec {
     version = "1.18.0";
@@ -105,7 +139,11 @@ buildPythonApplication rec {
   pythonImportsCheck = [ "zotero_mcp" ];
 
   passthru = {
-    inherit pyzotero;
+    # Pinned/overridden python packages used by zotero-mcp, exposed so they
+    # can be referenced as-is from outside this file (there is no global
+    # pythonPackages version of pdf-inspector).
+    inherit pyzotero pdf-inspector;
+    inherit (pythonPkgs) httpcore2 httpx2;
 
     updateScript = writeShellScript "update-zotero-mcp" ''
       set -euo pipefail
