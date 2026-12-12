@@ -75,12 +75,12 @@ let
 in
 buildPythonApplication rec {
   pname = "zotero-mcp";
-  version = "0.17.5";
+  version = "0.18.0";
   src = fetchFromGitHub {
     owner = "54yyyu";
     repo = "zotero-mcp";
     tag = "v${version}";
-    hash = "sha256-+BDv2/gdrbmVIW9vgsImnd6PCMHbSQJH9v+usUSTqj0=";
+    hash = "sha256-rjy3okUFCVGzpnuLPywoNf2niDxGhC8usRGKbsIKTrg=";
   };
   pyproject = true;
 
