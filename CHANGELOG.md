@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.6](https://github.com/misumisumi/flakes/compare/v7.2.5...v7.2.6) (2026-12-13)
+
+
+### Bug Fixes
+
+* **zotero-mcp:** define pdf-inspector in passthru, drop global pdf-inspector ([a8f2bf4](https://github.com/misumisumi/flakes/commit/a8f2bf4b8e5645081f7cb8359b66e340691d38e9))
+
 ## [7.2.5](https://github.com/misumisumi/flakes/compare/v7.2.4...v7.2.5) (2026-12-06)
 
 
