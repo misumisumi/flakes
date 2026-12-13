@@ -6,22 +6,22 @@
 }:
 let
   pname = "ibis-office-bin";
-  version = "0.8.11";
+  version = "0.8.12";
 
   # The asset and hash of every supported platform, kept together so
   # update.sh can refresh them all in one go.
   sources = {
     "x86_64-linux" = {
       asset = "ibisOffice-${version}-Linux-x86_64.flatpak";
-      hash = "sha256-PCcPZ4xeqTf/2H7susyaVMcPePwLYOOls4WSHoh3Xsc=";
+      hash = "sha256-i5ojS5su3oEIeZCNent1CuwrMJCYHsgIW+NzQ09BWug=";
     };
     "aarch64-linux" = {
       asset = "ibisOffice-${version}-Linux-aarch64.flatpak";
-      hash = "sha256-dHbNx/xVPWncXYpRL0HoYHyjKarT3St+UHScwGAowSQ=";
+      hash = "sha256-a5FugsR9N5rPzof1u1RogPE+j8bskABv9DUhmyGrDXg=";
     };
     "aarch64-darwin" = {
       asset = "ibisOffice-${version}-macOS.zip";
-      hash = "sha256-rirhMgiodiT4Wol6AFmA8eMOJOHPf6sR6Q877TXHZz8=";
+      hash = "sha256-zCd1XPZBfzYWaIS+seqRGLEe4LXdPHtvP6SFdjqfHUk=";
     };
   };
 

@@ -1,7 +1,7 @@
 {
   "blender-bin": {
-    "version": "5.3.0",
-    "hash": "sha256-2suCZBl6P3/aYAEoWlpQb8l+6UOIEmHCw71jyILyLgU="
+    "version": "5.3.1",
+    "hash": "sha256-MpSZJTJbuF7kJz6kwFhBqnq62BxVScFUNAn2gkvBgv4="
   },
   "blender-bin_lts": {
     "version": "5.2.5",
