@@ -3,6 +3,22 @@
   fetchurl,
 }:
 {
+  zotero-agent =
+    let
+      version = "0.18.0";
+    in
+    {
+      pname = "zotero-agent";
+      inherit version;
+      src = fetchurl {
+        url = "https://github.com/54yyyu/zotero-mcp/releases/download/v${version}/zotero-agent.xpi";
+        sha256 = "sha256-Dp06qvcU48lDaFVSkidY6JpaxWLKASW5rGlIxW1j7jU=";
+      };
+      addonId = "chat@zotero-mcp";
+      license = "agpl3Plus";
+      homepage = "https://github.com/54yyyu/zotero-mcp";
+      description = "An AI chat panel in Zotero that runs your own agent (Claude Code, Codex, pi): chat with your PDFs, cite pages, annotate and organise your library through zotero-cli.";
+    };
   zotero-better-bibtex =
     let
       version = "9.0.80";
