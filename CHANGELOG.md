@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.3.0](https://github.com/misumisumi/flakes/compare/v7.2.6...v7.3.0) (2026-12-15)
+
+
+### Features
+
+* **zotero-addons:** add zotero-agent ([f71ea69](https://github.com/misumisumi/flakes/commit/f71ea695a8e8ee67ec257b0635c277eb55d92ed4))
+* **zotero-addons:** add zotero-agent ([cdff624](https://github.com/misumisumi/flakes/commit/cdff624c3b555e58b7c6108606f6ec08ec481e66))
+
 ## [7.2.6](https://github.com/misumisumi/flakes/compare/v7.2.5...v7.2.6) (2026-12-13)
 
 
