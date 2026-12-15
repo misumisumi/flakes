@@ -100,6 +100,7 @@ In your `flake.nix`
   - wavesurfer-1.8.8p5
   - yaskkserv2-0.1.7
   - yaskkserv2-dict-2026.12.02.120711
+  - zotero-agent-0.18.0
   - zotero-better-bibtex-9.0.80
   - zotero-mcp-0.18.0
   - zotero-pdf-translate-2.4.8
