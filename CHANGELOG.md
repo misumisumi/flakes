@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.3.1](https://github.com/misumisumi/flakes/compare/v7.3.0...v7.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **zotero-agent:** fix binary path ([39f584e](https://github.com/misumisumi/flakes/commit/39f584e199904f0fdd4a17d13c9588597bbbfb17))
+* **zotero-agent:** fix binary path ([c766213](https://github.com/misumisumi/flakes/commit/c7662139031f87877acb14610a9f0d0127694d3e))
+
 ## [7.3.0](https://github.com/misumisumi/flakes/compare/v7.2.6...v7.3.0) (2026-12-15)
 
 
