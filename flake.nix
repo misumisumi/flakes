@@ -66,6 +66,11 @@
                   fetchurl
                   nix-update-script
                   stdenv
+                  coreutils
+                  curl
+                  procps
+                  unzip
+                  zip
                   ;
               }).override;
           };
@@ -106,6 +111,11 @@
                   fetchurl
                   nix-update-script
                   stdenv
+                  coreutils
+                  curl
+                  procps
+                  unzip
+                  zip
                   ;
               }).packages
                 pkgs
