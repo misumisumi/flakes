@@ -21,6 +21,10 @@ maven.buildMavenPackage {
 
   nativeBuildInputs = [ makeWrapper ];
 
+  # Maven Central occasionally rate limits dependency downloads with HTTP 429.
+  # Retry more times with backoff so transient limits do not fail the build.
+  mvnParameters = "-Daether.transport.http.retryHandler.count=8 -Daether.transport.http.retryHandler.interval=5000 -Daether.transport.http.retryHandler.intervalMax=60000";
+
   installPhase = ''
     runHook preInstall
 
