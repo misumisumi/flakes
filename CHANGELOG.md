@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.3.2](https://github.com/misumisumi/flakes/compare/v7.3.1...v7.3.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* resolve build check failures ([0ea2a28](https://github.com/misumisumi/flakes/commit/0ea2a2829ed517078e8fa845d40a15f5ff4b4ddd))
+
 ## [7.3.1](https://github.com/misumisumi/flakes/compare/v7.3.0...v7.3.1) (2026-12-16)
 
 
