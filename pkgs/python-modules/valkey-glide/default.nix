@@ -42,8 +42,8 @@ buildPythonPackage {
     sniffio
   ];
   postPatch = ''
-    substituteInPlace pyproject.toml \
-    --replace-fail "maturin==0.14.17" "maturin"
+    # Relax the exact maturin pin so the build uses the packaged maturin.
+    sed -i -E 's/"maturin[^"]*"/"maturin"/' pyproject.toml
   '';
   build-system = [
     rustPlatform.bindgenHook
