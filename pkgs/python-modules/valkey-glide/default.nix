@@ -13,13 +13,13 @@
 }:
 let
   pname = "valkey-glide";
-  version = "2.6.0";
+  version = "2.7.0";
   # Since 2.6.0 the sdist keeps the crate in a subdirectory.
   cargoRoot = "python/glide-async";
   src = fetchPypi {
     pname = "valkey_glide";
     inherit version;
-    sha256 = "sha256-a72FDPWZQ7d8dWdXnhqcdNzJcvjry+gTOrvAaeRAFmc=";
+    sha256 = "sha256-XiyBUpeIFkjUpIL0A2Yd4z+bvk/4uvoREXux3/6x+38=";
   };
 in
 buildPythonPackage {
@@ -32,7 +32,7 @@ buildPythonPackage {
   # Upstream issue: https://github.com/valkey-io/valkey-glide/issues/4884
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit pname version src cargoRoot;
-    hash = "sha256-awwyYKWqocaYLTEsgg3OePJ+Fje9i2ot4Z2VxYvaPnA=";
+    hash = "sha256-4IpHCeg9Pe8B0LPvglg4d40COTcK2jAMyOAErzbgiPI=";
   };
 
   dependencies = [
@@ -42,8 +42,8 @@ buildPythonPackage {
     sniffio
   ];
   postPatch = ''
-    substituteInPlace pyproject.toml \
-    --replace-fail "maturin==0.14.17" "maturin"
+    # Relax the exact maturin pin so the build uses the packaged maturin.
+    sed -i -E 's/"maturin[^"]*"/"maturin"/' pyproject.toml
   '';
   build-system = [
     rustPlatform.bindgenHook

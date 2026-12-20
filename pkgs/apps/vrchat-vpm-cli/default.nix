@@ -2,7 +2,7 @@
   fetchurl,
   writeScript,
   stdenvNoCC,
-  dotnet-sdk,
+  dotnet-sdk_8,
   unzip,
 }:
 let
@@ -27,7 +27,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     cp ./{README.md,LICENSE.md} $out/
     DLLPATH=$(find $out/tools -type f -name "vpm.dll")
     cat <<EOF > $out/bin/vpm
-      DOTNET_ROOT=${dotnet-sdk} ${dotnet-sdk}/bin/dotnet ''${DLLPATH} \$@
+      DOTNET_ROOT=${dotnet-sdk_8} ${dotnet-sdk_8}/bin/dotnet ''${DLLPATH} \$@
     EOF
     chmod +x $out/bin/vpm
   '';
