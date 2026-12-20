@@ -110,7 +110,7 @@ jobs:
           df -h
 
       - name: Build check
-        uses: gacts/run-and-post-run@v1
+        uses: gacts/run-and-post-run@v2
         timeout-minutes: 150
         env:
           ALL: ${{ needs.pre-build.outputs.all }}
