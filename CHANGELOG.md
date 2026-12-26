@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.3.3](https://github.com/misumisumi/flakes/compare/v7.3.2...v7.3.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **blender-bin:** skip hash refetch when already up to date ([1f26c92](https://github.com/misumisumi/flakes/commit/1f26c9285997860c43624abab9b897fe0edd1a18))
+* **blender-bin:** skip hash refetch when already up to date ([56f2715](https://github.com/misumisumi/flakes/commit/56f271587115d027deb773a5165b824318d0d0f1))
+
 ## [7.3.2](https://github.com/misumisumi/flakes/compare/v7.3.1...v7.3.2) (2026-12-19)
 
 
