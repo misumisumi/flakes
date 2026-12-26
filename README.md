@@ -104,7 +104,7 @@ In your `flake.nix`
   - zotero-mcp-0.18.0
   - zotero-pdf-translate-2.4.8
   - zotero-reading-list-1.7.3
-  - zotero-scipdf-8.1.1
+  - zotero-scihub-2.0.1
   - zotero-zotmoov-1.2.34
   - null
 
