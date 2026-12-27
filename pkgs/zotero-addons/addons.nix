@@ -103,25 +103,21 @@
       homepage = "https://github.com/Dominic-DallOsto/zotero-reading-list";
       description = "Keep track of whether you've read items in Zotero";
     };
-  zotero-scipdf =
+  zotero-scihub =
     let
-      version = "8.1.1";
+      version = "2.0.1";
     in
     {
-      pname = "zotero-scipdf";
+      pname = "zotero-scihub";
       inherit version;
       src = fetchurl {
-        url = "https://github.com/syt2/zotero-scipdf/releases/download/V${version}/sci-pdf.xpi";
-        sha256 = "sha256-fOCH/mzTIsqs53xfd1/5mVKlMU4xBOumbKPglH96nXA=";
+        url = "https://github.com/ethanwillis/zotero-scihub/releases/download/v${version}/zotero-scihub-${version}.xpi";
+        sha256 = "sha256-naj2dIaWQBhYVPpsgUBh4N/3JegRYUfEnGtLyaUed1o=";
       };
-      addonId = "scipdf@ytshen.com";
+      addonId = "scihub@example.com";
       license = "agpl3Plus";
-      homepage = "https://github.com/syt2/zotero-scipdf";
-      description = "Download PDF from Sci-Hub automatically (For Zotero7)";
-      updateOptions = [
-        "--version-regex"
-        "V(.*)"
-      ];
+      homepage = "https://github.com/ethanwillis/zotero-scihub";
+      description = "Download papers and books by DOI from Sci-Hub";
     };
   zotero-zotmoov =
     let
