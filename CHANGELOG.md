@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.4.0](https://github.com/misumisumi/flakes/compare/v7.3.3...v7.4.0) (2026-12-27)
+
+
+### Features
+
+* **zotero-addons:** replace zotero-scipdf with zotero-scihub ([faf7c7f](https://github.com/misumisumi/flakes/commit/faf7c7fb68c266b01909f3ac50ed8483480f1925))
+* **zotero-addons:** replace zotero-scipdf with zotero-scihub ([5b787c3](https://github.com/misumisumi/flakes/commit/5b787c30e257bf760b8303db2880d09265e0cfd1))
+
 ## [7.3.3](https://github.com/misumisumi/flakes/compare/v7.3.2...v7.3.3) (2026-12-26)
 
 
