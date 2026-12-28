@@ -63,6 +63,7 @@ In your `flake.nix`
   - devshell
   - discord-mcp-1.0.0-unstable-2026-10-23
   - ibis-office-bin-0.8.13
+  - isuzu-unity-cli-4.5.0
   - julius-speech-4.6
   - mcp-hub-5.1.0
   - mcpvault-0.19.1
