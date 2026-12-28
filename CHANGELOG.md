@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.5.0](https://github.com/misumisumi/flakes/compare/v7.4.0...v7.5.0) (2026-12-28)
+
+
+### Features
+
+* **isuzu-unity-cli:** add UnityMCP CLI package ([8a68b2a](https://github.com/misumisumi/flakes/commit/8a68b2a169020f9f6b4c7e9f76bed4129f0b28b3))
+* **isuzu-unity-cli:** add UnityMCP CLI package ([3533106](https://github.com/misumisumi/flakes/commit/353310653cb566dec3eb9011a5d8caabe26f957b))
+
 ## [7.4.0](https://github.com/misumisumi/flakes/compare/v7.3.3...v7.4.0) (2026-12-27)
 
 
