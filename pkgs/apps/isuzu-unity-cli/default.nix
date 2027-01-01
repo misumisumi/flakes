@@ -7,7 +7,7 @@
   darwin,
 }:
 let
-  version = "4.5.0";
+  version = "4.6.0";
 
   # Upstream ships this CLI as one standalone (NativeAOT) binary per
   # OS/CPU and no linux-aarch64 build. Keep the asset name and hash
@@ -18,15 +18,15 @@ let
   assets = {
     "x86_64-linux" = {
       name = "isuzu-unity-cli-linux-x64";
-      hash = "sha256-TQxt32FVlNbRGLw7snqZjjoIrjvE2dI3tbpcExge8nw=";
+      hash = "sha256-TTqLDW/2gpdXM6OlU7rO+tABnUsET6JuO1GxfJQl9ng=";
     };
     "aarch64-darwin" = {
       name = "isuzu-unity-cli-osx-arm64";
-      hash = "sha256-tdJiJuLrROoXqA1cKDlgQmEZktJTX4QCod6kKwchlmg=";
+      hash = "sha256-q6+j5TsQp1qGov0eFJvCJ7wHIVOhmu8BBc0H3zdi7gI=";
     };
     "x86_64-darwin" = {
       name = "isuzu-unity-cli-osx-x64";
-      hash = "sha256-Qwajr7yAaeT10qyW8cnVZk1Vff+1w9eIlHsyKepIWCw=";
+      hash = "sha256-gCHCaJTDkGr8ho84mPL+lmRlKoKJgZ3qVbdyRZTv610=";
     };
   };
 
