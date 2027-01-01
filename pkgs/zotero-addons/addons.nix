@@ -57,14 +57,14 @@
     };
   zotero-better-bibtex =
     let
-      version = "9.0.81";
+      version = "9.0.84";
     in
     {
       pname = "zotero-better-bibtex";
       inherit version;
       src = fetchurl {
         url = "https://github.com/retorquere/zotero-better-bibtex/releases/download/v${version}/zotero-better-bibtex-${version}.xpi";
-        sha256 = "sha256-9IgWwAU2JAiprA6jUQ+wlkq6XekjMPmIflKV8zvGUmw=";
+        sha256 = "sha256-1OuCvBF6nwsOiMor1yxuS7bqqMBclf731U3BzeMPiqM=";
       };
       addonId = "better-bibtex@iris-advies.com";
       license = "mit";
