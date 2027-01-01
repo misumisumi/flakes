@@ -121,14 +121,14 @@
     };
   zotero-zotmoov =
     let
-      version = "1.2.34";
+      version = "1.2.38";
     in
     {
       pname = "zotero-zotmoov";
       inherit version;
       src = fetchurl {
         url = "https://github.com/wileyyugioh/zotmoov/releases/download/${version}/zotmoov-${version}-fx.xpi";
-        sha256 = "sha256-PK1oxs9DcGY3YHQ9mbEWpFxv0cF3MvUMfQM1t/IMeFQ=";
+        sha256 = "sha256-8hBdqt32uKmr4UdX0iBFEQMhcUKDc1Y+1MC9H7XYRJc=";
       };
       addonId = "zotmoov@wileyy.com";
       license = "gpl3Only";
