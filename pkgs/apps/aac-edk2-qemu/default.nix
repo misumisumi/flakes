@@ -1,5 +1,6 @@
 {
   anti-anti-cheat-patch,
+  lib,
   OVMF,
 }:
 let
@@ -57,9 +58,18 @@ let
     cpu:
     (old: {
       pname = "aac-OVMF";
-      patches = old.patches or [ ] ++ [
-        anti-anti-cheat-patch.edk2Patch.${cpu}
-      ];
+      # nixpkgs' 18200168 TPM patch (for its edk2 202611) expects
+      # ArmCcaInitPeiLib in PlatformPeiLib, which the pinned edk2 202605
+      # (anti-anti-cheat-patch) does not have, so its hunks fail. It only
+      # touches ArmVirtPkg, which the x86_64 OVMF build does not compile,
+      # so drop it here. Remove this filter when bumping the pinned edk2.
+      patches =
+        lib.filter (
+          p: !(lib.hasSuffix "18200168f3a8ae07c5cbc446e2353073551698b5.patch" (builtins.baseNameOf (toString p)))
+        ) (old.patches or [ ])
+        ++ [
+          anti-anti-cheat-patch.edk2Patch.${cpu}
+        ];
       prePatch = ''
         rm -rf BaseTools
         cp -r ${edk2}/BaseTools BaseTools

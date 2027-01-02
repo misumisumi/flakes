@@ -136,6 +136,11 @@ buildPythonApplication rec {
     unidecode
   ]);
 
+  # Upstream's project name is "zotero-mcp-server", which differs from
+  # pname "zotero-mcp". pythonMetadataCheckPhase looks the distribution up
+  # by pname and fails with "No package metadata was found for zotero-mcp".
+  dontCheckPythonMetadata = true;
+
   pythonImportsCheck = [ "zotero_mcp" ];
 
   passthru = {

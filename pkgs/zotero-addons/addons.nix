@@ -57,14 +57,14 @@
     };
   zotero-better-bibtex =
     let
-      version = "9.0.81";
+      version = "9.0.84";
     in
     {
       pname = "zotero-better-bibtex";
       inherit version;
       src = fetchurl {
         url = "https://github.com/retorquere/zotero-better-bibtex/releases/download/v${version}/zotero-better-bibtex-${version}.xpi";
-        sha256 = "sha256-9IgWwAU2JAiprA6jUQ+wlkq6XekjMPmIflKV8zvGUmw=";
+        sha256 = "sha256-1OuCvBF6nwsOiMor1yxuS7bqqMBclf731U3BzeMPiqM=";
       };
       addonId = "better-bibtex@iris-advies.com";
       license = "mit";
@@ -73,14 +73,14 @@
     };
   zotero-pdf-translate =
     let
-      version = "2.4.8";
+      version = "2.5.2";
     in
     {
       pname = "zotero-pdf-translate";
       inherit version;
       src = fetchurl {
         url = "https://github.com/windingwind/zotero-pdf-translate/releases/download/v${version}/translate-for-zotero.xpi";
-        sha256 = "sha256-gUXplyxQf2uu6TuT0sLo5/4kOIxY8s6+CjfinbXeJuY=";
+        sha256 = "sha256-LyjrBTbI1ZtUMNKXVAJV6wUraTKBVCTT66deLrIkvNE=";
       };
       addonId = "zoteropdftranslate@euclpts.com";
       license = "agpl3Only";
@@ -89,14 +89,14 @@
     };
   zotero-reading-list =
     let
-      version = "1.7.3";
+      version = "1.8.2";
     in
     {
       pname = "zotero-reading-list";
       inherit version;
       src = fetchurl {
         url = "https://github.com/Dominic-DallOsto/zotero-reading-list/releases/download/v${version}/zotero-reading-list.xpi";
-        sha256 = "sha256-EHlk0FKEV/pTgIXe8eH037U36Sv+fmkVYCPUvQvPBOM=";
+        sha256 = "sha256-HpR2DNuYHhKLoipkUBdi3XsDLsg/y4gFNNNonNxonqo=";
       };
       addonId = "reading-list@hotmail.com";
       license = "gpl3";
@@ -121,14 +121,14 @@
     };
   zotero-zotmoov =
     let
-      version = "1.2.34";
+      version = "1.2.38";
     in
     {
       pname = "zotero-zotmoov";
       inherit version;
       src = fetchurl {
         url = "https://github.com/wileyyugioh/zotmoov/releases/download/${version}/zotmoov-${version}-fx.xpi";
-        sha256 = "sha256-PK1oxs9DcGY3YHQ9mbEWpFxv0cF3MvUMfQM1t/IMeFQ=";
+        sha256 = "sha256-8hBdqt32uKmr4UdX0iBFEQMhcUKDc1Y+1MC9H7XYRJc=";
       };
       addonId = "zotmoov@wileyy.com";
       license = "gpl3Only";
