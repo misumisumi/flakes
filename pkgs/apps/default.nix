@@ -34,6 +34,7 @@ let
       inherit
         OVMF
         anti-anti-cheat-patch
+        lib
         ;
     }
     // {
